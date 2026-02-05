@@ -4,7 +4,7 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "dayily"
+      interval: "daily"
   - package-ecosystem: npm
     directory: "/javascript"
     schedule:
